@@ -6,6 +6,7 @@ on: workflow_dispatch
 permissions: write-all
 jobs:
   deploy:
+    name: Deploy to production
     runs-on: ubuntu-latest
     steps:
       - run: echo "deploys nothing"
